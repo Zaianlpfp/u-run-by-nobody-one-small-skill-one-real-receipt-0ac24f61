@@ -25,7 +25,8 @@ RECEIPT = (
 EXPECTED_LENGTH = 232
 
 
-def main():
+def validate_receipt():
+    """Fail loudly if the receipt ever drifts from the site's words."""
     if len(RECEIPT) != EXPECTED_LENGTH:
         raise ValueError(
             "receipt must be %d characters, got %d"
@@ -39,6 +40,10 @@ def main():
         raise ValueError("receipt must carry its score")
     if not RECEIPT.endswith("Add-on 676, runbynobody.com/addon."):
         raise ValueError("receipt must close with its add-on number")
+
+
+def main():
+    validate_receipt()
     data = RECEIPT.encode("utf-8")
     try:
         os.makedirs("/output", exist_ok=True)
