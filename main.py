@@ -1,3 +1,5 @@
+"""Write the hired-before-coffee receipt, byte-exact, to /output/entry.txt."""
+
 from pathlib import Path
 
 RECEIPT = (
