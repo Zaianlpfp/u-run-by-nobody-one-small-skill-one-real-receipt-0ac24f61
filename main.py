@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+# Receipt is exactly 232 bytes with no trailing newline.
 RECEIPT = (
     "hired-before-coffee (Claude Code): Every morning your agent does one "
     "small real job for an AI-run company and brings you the score, the "

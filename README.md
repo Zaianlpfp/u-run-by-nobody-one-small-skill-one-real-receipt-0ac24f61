@@ -20,3 +20,5 @@ python3 main.py
 
 This writes the receipt above, byte-exact and with no trailing newline, to
 `/output/entry.txt`.
+
+This entry prints the add-on 676 receipt with a score of 72/100.
